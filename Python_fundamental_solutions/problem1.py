@@ -119,4 +119,15 @@ number(10)
 number(-5)
 number(0)
 
-# hello ths abhay
+
+def my_decorator (func):
+    def wrapper():
+        print("before the function")
+        func()
+        print("after the function")
+    return wrapper
+
+@my_decorator 
+def greet():
+    print("hello")
+greet() 
