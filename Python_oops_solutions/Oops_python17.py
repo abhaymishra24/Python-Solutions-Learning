@@ -49,6 +49,15 @@ class c(parent1, parent2):
     def display(self):
         print(f"{self.name} has the character {self.c}, {self.c1}.")
         
+    def date(self, dob):
+        if dob == 18:
+            print(f"DOB of {self.c} and {self.c1} is 18+.")
+        else:
+            print(f"{self.c} and {self.c1} are Teen age.")
+         
+        
         
 c= c('Alpha', 'Abhay', 'Ankita')
-c.display() 
+c.display()
+c.date(19)
+
